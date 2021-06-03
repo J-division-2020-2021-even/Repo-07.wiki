@@ -45,7 +45,7 @@ GROUP NUMBER-7
 |04| The diameter of carousels must be 60mm |
 ## Problem definition version 1.2 :-
 
-### Design a semi-automated petri plate loading machine, which is non-contaminated, smooth and quite (i.e. minimum noise emission). The machine should be semi-automatic and user-friendly. The machine should not cost more than 15,000/- and its speed must be minimum 100 plates/hour. The number of carousels (petri plate holder) should at least be 220 and of size 60mm diameter.
+### Design a semi-automated petri plate loading machine, which is non-contaminated, smooth and quite (i.e. minimum noise emission). The machine should be  user-friendly. The machine should not cost more than 15,000/- and its speed must be minimum 100 plates/hour. The number of carousels (petri plate holder) should at least be 220 and of size 60mm diameter.
 ## 1.5 Establish functions
 |Sl.no|Functions|
 |----|--------------------------------------------------------------------------------------|
@@ -54,7 +54,7 @@ GROUP NUMBER-7
 |03|Display the number of petri plates which are filled with media and time taken|
 ## Problem definition version 1.3 :-
 
-### Design a semi-automated petri plate loading machine, which is non-contaminated, smooth and quite (i.e. minimum noise emission). The machine should be semi-automatic and user-friendly. The machine should not cost more than 15,000/- and its speed must be minimum 100 plates/hour. The number of carousels (petri plate holder) should at least be 220 and of size 60mm diameter. The machine should dispense the media into the petri plates and also have the option to solidify the media dispensed (i.e. have the cooling unit). Also, it should display the number of petri plates filled with media and the time taken to do so. 
+### Design a semi-automated petri plate loading machine, which is non-contaminated, smooth and quite (i.e. minimum noise emission). The machine should be semi-automatic and user-friendly. The machine should not cost more than 10,000/- and its speed must be minimum 100 plates/hour. The number of petri plate holder should at least be 220 and of size 60mm diameter. The machine should dispense the media into the petri plates and also have the option to solidify the media dispensed (i.e. have the cooling unit). Also, it should display the number of petri plates filled with media and the time taken to do so. 
 
 
 
