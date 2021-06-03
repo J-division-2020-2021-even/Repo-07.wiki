@@ -16,6 +16,7 @@
 |13|Display the time taken|
 
 # 2.2 Function Tree
+
 # 2.3 Morphological chart
 |sl.No|Sub-Functions|Means 1|Means 2|Means 3|Means 4|
 |-----|-------------|-------|-------|-------|-------|
