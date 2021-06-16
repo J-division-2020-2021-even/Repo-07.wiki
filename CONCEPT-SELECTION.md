@@ -3,7 +3,7 @@
 |-----|-----------------|------|--------|--------|--------|--------|
 |1|Ease of use|
 |2|Working cost|
-|3|Efficiency|
+|4|Efficiency|
 | |Score(+)|
 | |Score(-)|
 | |TOTAL|
