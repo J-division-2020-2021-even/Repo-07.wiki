@@ -20,7 +20,7 @@
 ||Efficiency|0|Datum|
 |||||
 ||Ease of use|12| It becomes very easy to use because there is an indication buzzer and buttons for input. Only one petri plate should be placed at a time|
-|3|cost||It is not expensive as there is buzzer instead of LED display|
+|3|cost|8|It is not expensive as there is buzzer instead of LED display|
 ||Efficiency|7|It’s efficiency is a bit high due to disturbance in the process|
 |||||
 ||Ease of use|-6| It is not that easy to use because we need to place multiple petri plate at a time and remove them also|
