@@ -17,7 +17,7 @@
 
 # 4.2 Function Tree
 
-![image](https://user-images.githubusercontent.com/83590329/122204069-52027b80-cebc-11eb-8a94-8581a065c5de.png)
+![](https://github.com/J-division-2020-2021-even/Repo-07/blob/main/Screenshot%202021-06-16%20175504.jpg)
 
 # 4.3 Morphological chart
 |sl.No|Sub-Functions|Means 1|Means 2|Means 3|Means 4|
