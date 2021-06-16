@@ -17,7 +17,7 @@
 
 # 2.2 Function Tree
 
-![image](https://user-images.githubusercontent.com/83590329/120645448-10bea480-c496-11eb-93cf-e0247f61c1bd.png)
+![image](https://user-images.githubusercontent.com/83590329/122204069-52027b80-cebc-11eb-8a94-8581a065c5de.png)
 
 # 2.3 Morphological chart
 |sl.No|Sub-Functions|Means 1|Means 2|Means 3|Means 4|
