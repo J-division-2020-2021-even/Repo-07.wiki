@@ -57,10 +57,12 @@
 ### 6.	Key pad and display: the keypad and display is required to control all the functions involved petri plates to be culturing.
 ### 7.	IR sensor: The sensor is required for the proper filling of the media into the dishes as it detects the plates when placed for culturing. Its principle is that when an object comes closer to it, the infrared light from the LED reflects off the object and is detected by the receiver.
 ### 8.	Speaker: The mechanical energy compresses air and converts the motion into sound energy or sound pressure level. It is essential for the updation of the process taking place. 
-##   Sources:
-   ###     1) www.rapidmicrobiology.com
-### 2) www.integra-biosciences.com
-### 3) www.labmate-online.com
-### 4) https://youtu.be/8SC7EQCqksI
-### 5) https://www.systec-lab.com/mediafill-en/
 
+|SI NO. |components or parts used| mechanisms/working principles identified| links|
+|-------|------------------------|-----------------------------------------|------|
+|01|Motors (mechanical)|To run the machine precisely|www.integra-biosciences.com|
+|02|Sensors (electronic)|Required for filling of media into petri plates|www.labmate-online.com|
+|03|Speakers/keypad and display (electronic)|Control the function involved in culturing the petri plates|
+|04|Robotic/electric arm (electronic) or conveyer belts(mechanical)|To move the petri plates|https://youtu.be/8SC7EQCqksI|
+|05|Racks (mechanical)|To hold the petri plates|https://www.systec-lab.com/mediafill-en/|
+|06|Container (mechanical)|To hold the media|
