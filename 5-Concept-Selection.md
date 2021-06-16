@@ -29,15 +29,15 @@
 
 ## 5.3 Selected Design
 ![image](https://user-images.githubusercontent.com/83590329/122168465-f0311a00-ce99-11eb-957d-312b6eb68a44.png)
-
-## 5.4 Function Clustring 
+## 5.4 Product Architecture 
+### 5.4.1 Function Clustring 
 ![image](https://user-images.githubusercontent.com/83590329/122205008-63985300-cebd-11eb-8f30-9d44896481b6.png)
 
-## 5.5 Sub Systems
+### 5.4.2 Sub Systems
   1. Petri plate Handling Unit
   2. Media handling Unit
   3. Indication Unit
-## 5.6 INTERACTION DETAILS 
+### 5.4.3 INTERACTION DETAILS 
 |Petri Plate Handling Unit| Media Handling Unit| Indication Unit|
 |-------------------------|------------------------|---------------|
 |Material Interaction |X|X|
