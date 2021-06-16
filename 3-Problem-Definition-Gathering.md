@@ -2,7 +2,7 @@
 GROUP NUMBER-7
 ## Need statement :
 ### Biotechnologists need to prepare media on Petri plates for culturing of microorganisms or animal cell lines. On average, for the fermentation process, a person needs to prepare 100 plates per day. Automatic Petri plate filling machine loads sterilized media into it. The machine has to move Petri plates to and from the loading site continuously
-## 1.1 Question and answer
+## 3.1 Question and answer
 
 |Sl.no| Question | Answer | objective/Function/constraints |
 |---|------------------------------------------------------------|-------------------|-----------------|
@@ -15,7 +15,7 @@ GROUP NUMBER-7
 |07|What should be the source Electricity based or battery based?|Electricity| objective|
 |08|Do you need the cooler unit to solidify the medium?|Yes|Function|
 |09|Do you need the machine to be user-friendly|Yes|objective|
-## 1.2 Basic Survey And Requirement
+## 3.2 Basic Survey And Requirement
 |Sl.no|Observation From Surveys|Requirements|
 |----|---------------------------------------------------------------------|---------------------------------------------------------------------------|
 |01|weight of the machine|The weight should range between 50 to 55 kg|
@@ -23,7 +23,7 @@ GROUP NUMBER-7
 |03|Cost|Machine should be built with minimum budget|
 |04|Number of petri plates to be loaded in a hour|The machine should load at least 85 to 90 petri plates in a hour |
 |05|Materials to be used |Materials used to build, must be non toxic and light weight.|
-## 1.3 Identifying client’s objectives
+## 3.3 Identifying client’s objectives
 |Sl.no|objectives|
 |----|---------------------------------------------------|
 |01|Machine should be Semi-automatic|
@@ -31,22 +31,22 @@ GROUP NUMBER-7
 |03| Machine should be smooth and quite|
 |04| Machine should be user-friendly|
 
-## Problem definition version 1.1 :-
+## Problem definition version 1 :-
 
 ### Design a semi-automated petri plate loading machine, which is non-contaminated, smooth and quite (i.e. minimum noise emission). The machine should be semi-automatic. 
 
 
-## 1.4 Identify constraints 
+## 3.4 Identify constraints 
 |Sl.no|Constrains|
 |----|----------------------------------------------------------------------|
 |01|Machine should not cost more than 15000/-|
 |02|It’s speed must be minimum 100 plates/hour|
 |03| There must at least be 220 carousels|
 |04| The diameter of carousels must be 60mm |
-## Problem definition version 1.2 :-
+## Problem definition version 2 :-
 
 ### Design a semi-automated petri plate loading machine, which is non-contaminated, smooth and quite (i.e. minimum noise emission). The machine should be  user-friendly. The machine should not cost more than 15,000/- and its speed must be minimum 100 plates/hour. The number of carousels (petri plate holder) should at least be 220 and of size 60mm diameter.
-## 1.5 Establish functions
+## 3.5 Establish functions
 |Sl.no|Functions|
 |----|--------------------------------------------------------------------------------------|
 |01| Dispense the media into the petri plates|
