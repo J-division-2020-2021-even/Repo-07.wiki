@@ -1,4 +1,4 @@
-# 2.1 Establishing the functions
+# 4.1 Establishing the functions
 |sl.No|Functions                               |
 |-----|----------------------------------------|
 |1|Sense the empty plate|
@@ -15,11 +15,11 @@
 |12|Display the number of plates dispensed|
 |13|Display the time taken|
 
-# 2.2 Function Tree
+# 4.2 Function Tree
 
 ![image](https://user-images.githubusercontent.com/83590329/122204069-52027b80-cebc-11eb-8a94-8581a065c5de.png)
 
-# 2.3 Morphological chart
+# 4.3 Morphological chart
 |sl.No|Sub-Functions|Means 1|Means 2|Means 3|Means 4|
 |-----|-------------|-------|-------|-------|-------|
 |1|Sensing plate|Ultrasonic sensor![](https://cdn.sparkfun.com//assets/parts/1/3/5/0/8/15569-Ultrasonic_Distance_Sensor_-_HC-SR04-01a.jpg)|Infrared sensor![](https://5.imimg.com/data5/QH/MZ/FF/SELLER-43948449/ir-infrared-obstacle-avoidance-sensor-module-for-arduino-500x500.jpg)|Proximity sensor![](https://rukminim1.flixcart.com/image/416/416/jy7kyvk0/electronic-hobby-kit/4/m/r/npn-no-m-18-inductive-proximity-sensor-switch-jain-automation-original-imafghfnzczuxtvj.jpeg?q=70)|Metal detector sensor![](https://5.imimg.com/data5/DU/JP/EG/SELLER-87952969/metal-detector-sensor-500x500.jpg)|
@@ -31,7 +31,7 @@
 |7|Dispencer|DC motor![](https://images-na.ssl-images-amazon.com/images/I/71GYRByJOIL._SY355_.jpg)|Stepper motor![](https://www.elprocus.com/wp-content/uploads/2014/03/514-300x189.jpg)|Servo motor![](https://cdn.shopify.com/s/files/1/0300/6424/6919/files/SG90-Servo-Motor_600x600.jpg?v=1617260812)|Electrical pump![](https://www.azomining.com/images/equipments/EquipmentImage_694.jpg)|
 |8|Procoess Completion Indication |LED screen display![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcStLNxsiiY6jkt3dBubYJf0u3cKmPuos4b1rg&usqp=CAU)|Buzzer![](https://potentiallabs.com/cart/image/cache/catalog/buzzer-800x800.jpg)|LED indicator![](https://content.speedwaymotors.com/ProductImages/91131054_L_7c8e5960-5274-4579-865c-908f33939085.jpg)|Speaker![](https://rukminim1.flixcart.com/image/612/612/k5vcya80pkrrdj/speaker/laptop-desktop-speaker/c/t/z/zebronics-fame-2-0-channel-original-imafkjb9pesgmyzw.jpeg?q=70)|
 
-# 2.4 Concept Generation
+# 4.4 Generating Concept 
 ## 2.4.1 concept design 1
 ![image](https://user-images.githubusercontent.com/83590329/122167295-646abe00-ce98-11eb-8d16-02bc17ea38a2.png)
 ## 2.4.2 concept design 2
