@@ -31,4 +31,11 @@
 |7|Dispencer|DC motor![](https://images-na.ssl-images-amazon.com/images/I/71GYRByJOIL._SY355_.jpg)|Stepper motor![](https://www.elprocus.com/wp-content/uploads/2014/03/514-300x189.jpg)|Servo motor![](https://cdn.shopify.com/s/files/1/0300/6424/6919/files/SG90-Servo-Motor_600x600.jpg?v=1617260812)|Electrical pump![](https://www.azomining.com/images/equipments/EquipmentImage_694.jpg)|
 |8|Procoess Completion Indication|LED screen display![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcStLNxsiiY6jkt3dBubYJf0u3cKmPuos4b1rg&usqp=CAU)|Buzzer![](https://potentiallabs.com/cart/image/cache/catalog/buzzer-800x800.jpg)|LED indicator![](https://content.speedwaymotors.com/ProductImages/91131054_L_7c8e5960-5274-4579-865c-908f33939085.jpg)|Speaker![](https://rukminim1.flixcart.com/image/612/612/k5vcya80pkrrdj/speaker/laptop-desktop-speaker/c/t/z/zebronics-fame-2-0-channel-original-imafkjb9pesgmyzw.jpeg?q=70)|
 
-# 2.4** Concept Generation**
+# 2.4 Concept Generation
+## concept design 1
+![image](https://user-images.githubusercontent.com/83590329/122167295-646abe00-ce98-11eb-8d16-02bc17ea38a2.png)
+## concept design 2
+![image](https://user-images.githubusercontent.com/83590329/122167632-df33d900-ce98-11eb-8bd4-77def0c1d4f3.png)
+## concept design 3
+![image](https://user-images.githubusercontent.com/83590329/122168465-f0311a00-ce99-11eb-957d-312b6eb68a44.png)
+
