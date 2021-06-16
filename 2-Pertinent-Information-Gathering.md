@@ -62,7 +62,7 @@
 |-------|------------------------|-----------------------------------------|------|
 |01|Motors (mechanical)|To run the machine precisely|www.integra-biosciences.com|
 |02|Sensors (electronic)|Required for filling of media into petri plates|www.labmate-online.com|
-|03|Speakers/keypad and display (electronic)|Control the function involved in culturing the petri plates|
+|03|Speakers/keypad and display (electronic)|Control the function involved in culturing the petri plates|https://ayj168.en.made-in-china.com/product/vsUxcOPYZXhT/China-Automatic-Petri-Lab-Dish-Filler.html
 |04|Robotic/electric arm (electronic) or conveyer belts(mechanical)|To move the petri plates|https://youtu.be/8SC7EQCqksI|
 |05|Racks (mechanical)|To hold the petri plates|https://www.systec-lab.com/mediafill-en/|
-|06|Container (mechanical)|To hold the media|
+|06|Container (mechanical)|To hold the media|https://800ezmicro.com/equipment/media-preparation/49-systec-mediafill.html
