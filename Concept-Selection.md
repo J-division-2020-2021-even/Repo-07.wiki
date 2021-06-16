@@ -46,7 +46,7 @@
 
 |Media Handling Unit| Petri Plate Handling Unit| Indication Unit|
 |-------------------------|------------------------|---------------|
-|Material Interaction |X||
+|Material Interaction |X|✓|
 |Data Interaction |X|✓|
 |Spatial Interaction|✓|✓|
 
