@@ -42,16 +42,16 @@
 |-------------------------|------------------------|---------------|
 |Material Interaction |X|X|
 |Data Interaction| X| X|
-|Spatial Interaction||X|
+|Spatial Interaction|✓|X|
 
 |Media Handling Unit| Petri Plate Handling Unit| Indication Unit|
 |-------------------------|------------------------|---------------|
 |Material Interaction |X||
-|Data Interaction |X||
-|Spatial Interaction|||
+|Data Interaction |X|✓|
+|Spatial Interaction|✓|✓|
 
 |Indication Unit| Media Handling Unit| Petri Plate Handling Unit|
 |-------------------------|------------------------|---------------|
-|Material Interaction||X|
-|Data Interaction||X|
-|Spatial Interaction||X|
+|Material Interaction|✓|X|
+|Data Interaction|✓|X|
+|Spatial Interaction|✓|X|
