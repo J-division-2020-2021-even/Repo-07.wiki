@@ -40,18 +40,18 @@
 ## 5.6 INTERACTION DETAILS 
 |Petri Plate Handling Unit| Media Handling Unit| Indication Unit|
 |-------------------------|------------------------|---------------|
-|Material Interaction|||
-|Data Interaction|||
-|Spatial Interaction|||
+|Material Interaction |X|X|
+|Data Interaction| X| X|
+|Spatial Interaction||X|
 
 |Media Handling Unit| Petri Plate Handling Unit| Indication Unit|
 |-------------------------|------------------------|---------------|
-|Material Interaction|||
-|Data Interaction|||
+|Material Interaction |X||
+|Data Interaction |X||
 |Spatial Interaction|||
 
 |Indication Unit| Media Handling Unit| Petri Plate Handling Unit|
 |-------------------------|------------------------|---------------|
-|Material Interaction|||
-|Data Interaction|||
-|Spatial Interaction|||
+|Material Interaction||X|
+|Data Interaction||X|
+|Spatial Interaction||X|
