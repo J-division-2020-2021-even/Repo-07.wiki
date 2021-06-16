@@ -26,3 +26,32 @@
 ||Ease of use|-6| It is not that easy to use because we need to place multiple petri plate at a time and remove them also|
 |4|cost|-8|It becomes costly due to LED display and cooling unit|
 ||Efficiency|7|It is quite efficient because of holding capacity of petri plate|
+
+## 5.3 Selected Design
+![image](https://user-images.githubusercontent.com/83590329/122168465-f0311a00-ce99-11eb-957d-312b6eb68a44.png)
+
+## 5.4 Function Clustring 
+![image](https://user-images.githubusercontent.com/83590329/122179408-1dcf9080-cea5-11eb-9207-8b604fd12f0c.png)
+
+## 5.5 Sub Systems
+  1. Petri plate Handling Unit
+  2. Media handling Unit
+  3. Indication Unit
+## 5.6 INTERACTION DETAILS 
+|Petri Plate Handling Unit| Media Handling Unit| Indication Unit|
+|-------------------------|------------------------|---------------|
+|Material Interaction|||
+|Data Interaction|||
+|Spatial Interaction|||
+
+|Media Handling Unit| Petri Plate Handling Unit| Indication Unit|
+|-------------------------|------------------------|---------------|
+|Material Interaction|||
+|Data Interaction|||
+|Spatial Interaction|||
+
+|Indication Unit| Media Handling Unit| Petri Plate Handling Unit|
+|-------------------------|------------------------|---------------|
+|Material Interaction|||
+|Data Interaction|||
+|Spatial Interaction|||
