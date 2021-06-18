@@ -1,33 +1,36 @@
 ## 5.1 PUGH CHART
 |Sl.no|DESIGN OBJECTIVES|WEIGHT|DESIGH 1|DESIGN 2|DESIGN 3|DESIGN 4|
 |-----|-----------------|------|--------|--------|--------|--------|
-|1|User friendly|6|+|Datum|++|-|
-|2|Working cost|8|-|Datum|+|-|
-|3|Efficiency|7|+|Datum|+|+|
-|4|
-| |Score(+)| |13|0|27|7|
-| |Score(-)| |8|0|0|14|
-| |TOTAL| |5|0|27|-7|
+|1|User friendly|6|+|Datum|++|--|
+|2|Semi-automatic|8|-|Datum|+|+|
+|3|Hygienic|7|--|Datum|++|-|
+|4|Smooth and quite|5|-|Datum|-|-|
+| |Score(+)| |6|0|34|8|
+| |Score(-)| |27|5|0|24|
+| |TOTAL| |-21|0|29|-16|
 
 ## 5.2 JUSTIFICATIONS
 |DESIGN NO.|OBJECTIVE|SCORE ALLOCATED|JUSTIFICATION FOR THE SCORE|
 |----------|---------|---------------|---------------------------|
 ||User friendly|6| It is easy to use that is because their is a LED display and a medium holder. We just need to keep the plates in their places|
-|1|cost|-8|It becomes expensive, because there is LED display|
-||efficiency|7|It is efficient, because there is more output due to number of plates it can hold|
+||Semi-automatic|-8|It is quite automatic because there is a presence of screen rather than buttons|
+||Hygienic|-14|It is not hygienic because, as there are more number of slots for petri plates, so there is a chance of media falling out of the plate's diameter|
+||Smooth and quite|-5|There might be some sound due to the presence of chain conveyer|
 |||||
 ||User friendly|0|Datum|
-|2|cost|0|Datum|
-||Efficiency|0|Datum|
+|2|Semi-automatic|0|Datum|
+||Hygienic|0|Datum|
+||Smooth and quite|0|Datum|
 |||||
 ||User friendly|12| It becomes very easy to use because there is an indication buzzer and buttons for input. Only one petri plate should be placed at a time|
-|3|cost|8|It is not expensive as there is buzzer instead of LED display|
-||Efficiency|7|It’s efficiency is a bit high due to disturbance in the process|
+|3|Semi-automatic|8|Yes, it is semi-automatic machine as, we need to place the plates on the machine and there is a presence of buttons for the input of numbers|
+||Hygienic|14|It is most hygienic because, there is only one plate holder in a column and there is a sensor to avoid the filling of media out of the plates and also there is tube filling|
+||Smooth and quite|-5|There might be some sound produced because of the presence of dry heat and conveyer belt|
 |||||
-||User friendly|-6| It is not that easy to use because we need to place multiple petri plate at a time and remove them also|
-|4|cost|-8|It becomes costly due to LED display and cooling unit|
-||Efficiency|7|It is quite efficient because of holding capacity of petri plate|
-
+||User friendly|-12| It is not that easy to use because we need to place multiple petri plate at a time and remove them also|
+|4|Semi-automatic|8|yes, it is semi-automatic as we need to place the plates and remove the plates by ourselves|
+||Hygienic|-7|It cannot be hygienic as there are multiple plate holders in a column and there is a pipe, where there is a chance of leakage|
+||Smooth and quite|-5|This machine can make noise as, there is a cooling unit and also the screw conveyer|
 ## 5.3 Selected Design
 ![image](https://user-images.githubusercontent.com/83590329/122168465-f0311a00-ce99-11eb-957d-312b6eb68a44.png)
 ## 5.4 Product Architecture 
