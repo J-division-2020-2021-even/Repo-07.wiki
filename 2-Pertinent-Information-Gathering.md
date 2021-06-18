@@ -23,7 +23,7 @@
 
 
 
-### Automated petri plate allows the sterilised media to be filled inti the dishes and be moved to the loading site continuously. For doing so, we require a proper dishes holder of appropriate sizes (diameters) and also we require a keypad display to enter the number of plates or the amount of sterilised media that needed to be filled into the petri plates.
+### Automated petri plate allows the sterilised media to be filled inti the dishes and be moved to the loading site continuously. For doing so, we require a proper dishes holder of appropriate sizes (diameters) and also we require a keypad display to enter the number of plates or the amount of sterilized media that needed to be filled into the petri plates.
 
 
 
