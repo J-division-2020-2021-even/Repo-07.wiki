@@ -4,6 +4,7 @@
 |1|User friendly|6|+|Datum|++|-|
 |2|Working cost|8|-|Datum|+|-|
 |3|Efficiency|7|+|Datum|+|+|
+|4|
 | |Score(+)| |13|0|27|7|
 | |Score(-)| |8|0|0|14|
 | |TOTAL| |5|0|27|-7|
