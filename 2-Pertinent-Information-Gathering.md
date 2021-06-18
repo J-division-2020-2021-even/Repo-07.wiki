@@ -52,7 +52,7 @@
 ### 1.	Microcontroller : It is an integrated (IC) device used for controlling other options of an electronic system, usually via a microprocessor unit, memory and some peripherals.
 ### 2.	RTC: It’s a real time clock. Using this, we can keep a track of long timelines and count the periodicity of an input that is connected.
 ### 3.	Servo Motors: They are rotary or linear actuators that rotate and push the parts of a machine with precision. Mainly used on angular or linear position and for specific velocity and acceleration. 
-### 4.	Pill container: It holds the petri plates or the test tubes that are used in culturing.
+### 4.Racks : It holds the petri plates or the test tubes that are used in culturing.
 ### 5.	Power supply: power supply is required for the machine to move the petri plates to and from the loading sites.  
 ### 6.	Key pad and display: the keypad and display is required to control all the functions involved petri plates to be culturing.
 ### 7.	IR sensor: The sensor is required for the proper filling of the media into the dishes as it detects the plates when placed for culturing. Its principle is that when an object comes closer to it, the infrared light from the LED reflects off the object and is detected by the receiver.
