@@ -32,7 +32,8 @@
 ||Hygienic|-7|It cannot be hygienic as there are multiple plate holders in a column and there is a pipe, where there is a chance of leakage|
 ||Smooth and quite|-5|This machine can make noise as, there is a cooling unit and also the screw conveyer|
 ## 5.3 Selected Design
-![image](https://user-images.githubusercontent.com/83590329/122168465-f0311a00-ce99-11eb-957d-312b6eb68a44.png)
+![petri plate](https://user-images.githubusercontent.com/83587124/125077425-b640e580-e0de-11eb-8515-b56503c9c0e5.jpeg)
+
 ## 5.4 Product Architecture 
 ### 5.4.1 Function Clustering 
 ![](https://github.com/J-division-2020-2021-even/Repo-07/blob/main/Screenshot%202021-06-16%20181101.jpg)
