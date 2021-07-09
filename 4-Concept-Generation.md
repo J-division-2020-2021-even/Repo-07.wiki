@@ -37,7 +37,8 @@
 ## 2.4.2 concept design 2
 ![image](https://user-images.githubusercontent.com/83590329/122167632-df33d900-ce98-11eb-8bd4-77def0c1d4f3.png)
 ## 2.4.3 concept design 3
-![image](https://user-images.githubusercontent.com/83590329/122168465-f0311a00-ce99-11eb-957d-312b6eb68a44.png)
+![petri plate](https://user-images.githubusercontent.com/83587124/125077425-b640e580-e0de-11eb-8515-b56503c9c0e5.jpeg)
+
 ## 2.4.4 concept design 4
 ![image](https://user-images.githubusercontent.com/83590329/122169152-b6acde80-ce9a-11eb-995a-5936ec0198f5.png)
 
