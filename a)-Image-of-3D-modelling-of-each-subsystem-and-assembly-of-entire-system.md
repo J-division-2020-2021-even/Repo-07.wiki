@@ -1,4 +1,3 @@
-# A. 3D model
 ## 1. Handling the petri plates
 ### Conveyer belt
 ![conveyer](https://user-images.githubusercontent.com/83586341/127303032-3eec6c70-ac5f-4320-b585-f75bcb04b762.jpg)
