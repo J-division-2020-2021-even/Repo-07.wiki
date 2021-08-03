@@ -1,4 +1,3 @@
-# D. Bill Of Materials
 ## 1. Handling the petri plates
 |SL.no| Part Name| Material with which part is made | Description about part | Quantity required |
 |------|----------|----------------------------------|-----------------------|--------------------|
