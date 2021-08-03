@@ -1,4 +1,3 @@
-# B. Circuit diagrams
 ## circuit for conveyor belt
 ![conveyer belt](https://user-images.githubusercontent.com/83585829/125574279-b6cca730-96f1-4db8-8109-afff76a3bdd8.jpeg)
 ## circuit for Robotic arm
