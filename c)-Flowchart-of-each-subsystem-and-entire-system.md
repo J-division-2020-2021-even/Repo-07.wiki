@@ -1,4 +1,3 @@
-# C. Flow Chart
 ## 1. Handling the petri plates
 ![plates handling ss](https://user-images.githubusercontent.com/83586341/125426304-a7293ea5-13c5-40f2-b04a-eb2573bd0ecb.jpg)
 ## 2. Media dispensing
